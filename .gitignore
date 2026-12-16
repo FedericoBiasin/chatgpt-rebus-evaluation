@@ -1,0 +1,5 @@
+# Keep unpublished raw materials and personal data out of public commits
+raw_transcripts/
+private/
+*.tmp
+.DS_Store
