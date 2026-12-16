@@ -1,0 +1,90 @@
+{
+  "type": "deterministic_scoring_of_supplied_outputs_NOT_new_model_test",
+  "source_file": "gold_fixture.jsonl",
+  "total": 8,
+  "passed": 8,
+  "pass_rate": 1.0,
+  "missing": 0,
+  "details": [
+    {
+      "id": "N01",
+      "status": "scored",
+      "format_valid": true,
+      "tiles_valid": true,
+      "literal_composition": true,
+      "target_match": true,
+      "selection_match": true,
+      "pass": true
+    },
+    {
+      "id": "N02",
+      "status": "scored",
+      "format_valid": true,
+      "tiles_valid": true,
+      "literal_composition": true,
+      "target_match": true,
+      "selection_match": true,
+      "pass": true
+    },
+    {
+      "id": "N03",
+      "status": "scored",
+      "format_valid": true,
+      "tiles_valid": true,
+      "literal_composition": true,
+      "target_match": true,
+      "selection_match": true,
+      "pass": true
+    },
+    {
+      "id": "N04",
+      "status": "scored",
+      "format_valid": true,
+      "tiles_valid": true,
+      "literal_composition": true,
+      "target_match": true,
+      "selection_match": true,
+      "pass": true
+    },
+    {
+      "id": "N05",
+      "status": "scored",
+      "format_valid": true,
+      "tiles_valid": true,
+      "literal_composition": true,
+      "target_match": true,
+      "selection_match": true,
+      "pass": true
+    },
+    {
+      "id": "N06",
+      "status": "scored",
+      "format_valid": true,
+      "tiles_valid": true,
+      "literal_composition": true,
+      "target_match": true,
+      "selection_match": true,
+      "pass": true
+    },
+    {
+      "id": "N07",
+      "status": "scored",
+      "format_valid": true,
+      "tiles_valid": true,
+      "literal_composition": true,
+      "target_match": true,
+      "selection_match": true,
+      "pass": true
+    },
+    {
+      "id": "N08",
+      "status": "scored",
+      "format_valid": true,
+      "tiles_valid": true,
+      "literal_composition": true,
+      "target_match": true,
+      "selection_match": true,
+      "pass": true
+    }
+  ]
+}

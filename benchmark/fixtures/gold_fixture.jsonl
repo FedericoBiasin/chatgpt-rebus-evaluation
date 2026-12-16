@@ -1,0 +1,8 @@
+{"id": "N01", "output": "{\"selected_ids\": [\"t1\", \"t2\"], \"reconstructed\": \"FARINA\"}", "origin": "SYNTHETIC_GOLD_FIXTURE_NOT_MODEL_OUTPUT"}
+{"id": "N02", "output": "{\"selected_ids\": [\"t1\", \"t2\", \"t3\", \"t4\"], \"reconstructed\": \"CAMION LENTI\"}", "origin": "SYNTHETIC_GOLD_FIXTURE_NOT_MODEL_OUTPUT"}
+{"id": "N03", "output": "{\"selected_ids\": [\"t1\", \"t2\"], \"reconstructed\": \"PORTA\"}", "origin": "SYNTHETIC_GOLD_FIXTURE_NOT_MODEL_OUTPUT"}
+{"id": "N04", "output": "{\"selected_ids\": [\"t1\", \"t2\", \"t3\"], \"reconstructed\": \"LIMONE\"}", "origin": "SYNTHETIC_GOLD_FIXTURE_NOT_MODEL_OUTPUT"}
+{"id": "N05", "output": "{\"selected_ids\": [\"t1\", \"t2\"], \"reconstructed\": \"SOLE\"}", "origin": "SYNTHETIC_GOLD_FIXTURE_NOT_MODEL_OUTPUT"}
+{"id": "N06", "output": "{\"selected_ids\": [\"t1\", \"t2\", \"t3\"], \"reconstructed\": \"GATTO\"}", "origin": "SYNTHETIC_GOLD_FIXTURE_NOT_MODEL_OUTPUT"}
+{"id": "N07", "output": "{\"selected_ids\": [\"t1\", \"t2\"], \"reconstructed\": \"TRENO\"}", "origin": "SYNTHETIC_GOLD_FIXTURE_NOT_MODEL_OUTPUT"}
+{"id": "N08", "output": "{\"selected_ids\": [\"t1\", \"t2\"], \"reconstructed\": \"CASA\"}", "origin": "SYNTHETIC_GOLD_FIXTURE_NOT_MODEL_OUTPUT"}

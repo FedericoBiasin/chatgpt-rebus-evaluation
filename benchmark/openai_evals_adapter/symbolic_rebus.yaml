@@ -1,0 +1,10 @@
+# Illustrative OpenAI Evals registry configuration; not yet verified by an installed Evals run.
+# Place JSONL under evals/registry/data/rebus-symbolic/rebus.jsonl
+rebus-symbolic.dev.v0:
+  id: rebus-symbolic.dev.v0
+  description: "Italian rebus symbolic composition — draft, 8 newly designed cases"
+  metrics: [accuracy]
+rebus-symbolic.dev.v0.test:
+  class: evals.elsuite.basic.match:Match
+  args:
+    samples_jsonl: rebus-symbolic/rebus.jsonl

@@ -1,0 +1,8 @@
+{"id": "N01", "output": "{\"selected_ids\": [\"t4\"], \"reconstructed\": \"FARINA\"}", "origin": "SYNTHETIC_NEGATIVE_FIXTURE_NOT_MODEL_OUTPUT"}
+{"id": "N02", "output": "{\"selected_ids\": [\"t5\"], \"reconstructed\": \"CAMION LENTI\"}", "origin": "SYNTHETIC_NEGATIVE_FIXTURE_NOT_MODEL_OUTPUT"}
+{"id": "N03", "output": "{\"selected_ids\": [\"t3\"], \"reconstructed\": \"PORTA\"}", "origin": "SYNTHETIC_NEGATIVE_FIXTURE_NOT_MODEL_OUTPUT"}
+{"id": "N04", "output": "{\"selected_ids\": [\"t4\"], \"reconstructed\": \"LIMONE\"}", "origin": "SYNTHETIC_NEGATIVE_FIXTURE_NOT_MODEL_OUTPUT"}
+{"id": "N05", "output": "{\"selected_ids\": [\"t3\"], \"reconstructed\": \"SOLE\"}", "origin": "SYNTHETIC_NEGATIVE_FIXTURE_NOT_MODEL_OUTPUT"}
+{"id": "N06", "output": "{\"selected_ids\": [\"t4\"], \"reconstructed\": \"GATTO\"}", "origin": "SYNTHETIC_NEGATIVE_FIXTURE_NOT_MODEL_OUTPUT"}
+{"id": "N07", "output": "{\"selected_ids\": [\"t3\"], \"reconstructed\": \"TRENO\"}", "origin": "SYNTHETIC_NEGATIVE_FIXTURE_NOT_MODEL_OUTPUT"}
+{"id": "N08", "output": "{\"selected_ids\": [\"t3\"], \"reconstructed\": \"CASA\"}", "origin": "SYNTHETIC_NEGATIVE_FIXTURE_NOT_MODEL_OUTPUT"}
