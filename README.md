@@ -78,3 +78,12 @@ Interested in reproducible model evaluation, human feedback quality, and regress
 **Expected construction**
 
 ![Expected construction — CAMION LENTI](evidence/case_B_expected.png)
+
+
+## Reproducible Evaluation Pilot
+
+Eight new, unrun symbolic composition tests with a deterministic scorer, documented fixtures, and an OpenAI Evals draft adapter.
+
+[Explore the benchmark](benchmark/README.md)
+
+Historical image-based cases remain separate from the new evaluation dataset.
