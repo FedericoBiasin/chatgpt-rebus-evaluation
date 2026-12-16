@@ -1,0 +1,4 @@
+case_id,language,task_type,target,observed_output_summary,criterion_result,source,model_version,timestamp,repeat_count
+A,Italian,image-generation,FARINA,F + spiga + molino,fail under evaluator-defined rule,original report and compiled report,not recorded,not recorded,not recorded
+B,Italian,image-generation,CAMION LENTI,truck + snail,fail under evaluator-defined rule,original report and compiled report,not recorded,not recorded,not recorded
+C,Italian,follow-up explanation,CAMION LENTI,full-word labeled truck/lenses and joining,fail under evaluator-defined rule,follow-up document and compiled report,not recorded,not recorded,not recorded
