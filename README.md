@@ -56,3 +56,25 @@ This is an independent evaluation project authored by Federico Biasin. **It is n
 ## Contact / potential collaboration
 
 Interested in reproducible model evaluation, human feedback quality, and regression testing. Please use the author's public professional profile to discuss a scoped pilot collaboration.
+
+## Visual Evidence
+
+### Case A — FARINA
+
+**Observed model output**
+
+![Observed model output — FARINA](evidence/case_A_observed.png)
+
+**Expected construction**
+
+![Expected construction — FARINA](evidence/case_A_expected.png)
+
+### Case B — CAMION LENTI
+
+**Observed model output**
+
+![Observed model output — CAMION LENTI](evidence/case_B_observed.png)
+
+**Expected construction**
+
+![Expected construction — CAMION LENTI](evidence/case_B_expected.png)
